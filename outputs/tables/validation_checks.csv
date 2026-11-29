@@ -1,0 +1,12 @@
+check,material,value,rule,result
+Check 1 No adsorption,inert,"50% reached at 3.99 s (expected 4.00 s, err 0.33%)",within 5% of L/u,PASS
+Check 2 Mass balance,A,error 0.000%,abs(error) < 1%,PASS
+Check 2 Mass balance,B,error 0.000%,abs(error) < 1%,PASS
+Check 2 Mass balance,C,error 0.000%,abs(error) < 1%,PASS
+Check 3 Full at the end,A,"C/C0 = 1.0000, max q err = 0.000%",C/C0 >= 0.99 and q within 1% of q*,PASS
+Check 3 Full at the end,B,"C/C0 = 0.9991, max q err = 0.089%",C/C0 >= 0.99 and q within 1% of q*,PASS
+Check 3 Full at the end,C,"C/C0 = 1.0000, max q err = 0.000%",C/C0 >= 0.99 and q within 1% of q*,PASS
+Check 4 Ideal filling time,A,stoich 1985.4 s vs area 1985.4 s (0.00%),within 1% of stoich_time,PASS
+Check 4 Ideal filling time,B,stoich 1155.4 s vs area 1155.4 s (0.01%),within 1% of stoich_time,PASS
+Check 4 Ideal filling time,C,stoich 1705.1 s vs area 1705.1 s (0.00%),within 1% of stoich_time,PASS
+Check 5 Grid N=100 vs N=200,A,largest difference = 0.0443,INFO (< 0.05 means N=100 is fine),INFO
